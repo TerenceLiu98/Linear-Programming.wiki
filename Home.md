@@ -1,1 +1,2 @@
-Welcome to the Linear-Programming wiki!
+This The collection of the 'Linear Programming and Integer Programming (1) (Dr.Dennis ChEUNG)
+
